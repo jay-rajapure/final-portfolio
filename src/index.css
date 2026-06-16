@@ -1,0 +1,64 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-neutral-900: #121212;
+  --color-neutral-850: #171717;
+  --color-neutral-800: #262626;
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+/* Custom scrollbar and behavior */
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 80px;
+  background-color: #0a0a0a;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0a0a0a;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #262626;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #404040;
+}
+
+/* Bento card styles as per template rules */
+.bento-panel {
+  background-color: #121212;
+  border: 1px solid #262626;
+  border-radius: 1.5rem; /* rounded-3xl */
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.bento-panel:hover {
+  border-color: #404040;
+}
+
+.bento-panel-interactive {
+  background-color: #171717;
+  border: 1px solid #262626;
+  border-radius: 1.5rem;
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.bento-panel-interactive:hover {
+  border-color: #3b82f6; /* blue-500 hover highlight as in template Identity */
+}
+
+/* Background dots instead of glowing blobs to matches premium minimalism */
+.bento-dots-bg {
+  background-image: radial-gradient(#262626 1px, transparent 1px);
+  background-size: 24px 24px;
+}
